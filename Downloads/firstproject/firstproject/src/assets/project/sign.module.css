@@ -1,0 +1,266 @@
+/* *{
+    padding: 0;margin: 0;  overflow: hidden;
+}
+.signpage{
+    width: 100%;height: 100vh;
+    display: flex; flex-direction: row;
+  position: relative; 
+  overflow: visible;
+}
+.left{
+    height: 100%;width: 50%;background-color: rgb(0, 60, 128);
+}
+.right{
+    height: 100%;width: 50%;background-color: rgb(0, 60, 128);
+    display: flex;justify-content: center;align-items: center;
+}
+@media (max-width: 768px) {
+    .signpage {
+        flex-direction: column;
+        height: auto;
+    }
+    .left, .right {
+        width: 100%;
+        height: 300px; /* or auto */
+    /* }
+      .image {
+    width: 60%;
+    height: 30%;
+  } */
+   /* .mini {
+    width: 90%;
+    height: auto;
+  }
+
+  .uppage,
+  .midpage,
+  .downpage,
+  .matter,
+  .box,.click{
+    font-size: 0.5rem;
+  }
+} */ 
+
+/* @media (max-width: 300px) {
+  .uppage,
+  .midpage,
+  .downpage {
+    font-size: 0.9rem;
+  }
+
+  .mini {
+    width: 95%;
+  }
+
+} */
+/* .round{
+    height: 100%;width: 100%;border-radius: 0% 50% 50% 0%;background-color:  #90e0ef;
+    display: flex;justify-content: center;align-items: center;
+}
+.round1{
+    height: 100%;width: 100%;border-radius: 50% 0% 0% 50%;background-color:  #90e0ef;
+    display: flex;justify-content: center;align-items: center;
+}
+.image{
+    height: 40%;width: 50%;background: url("./adityalogo.jpg");background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.mini{
+    height: 70%;width: 70%;background-color: white;border: 5px solid rgb(0, 60, 128);
+    border-radius: 20px;
+    display: flex;flex-direction: column;
+    font-weight: bold;
+}
+.uppage{
+    height: 15%;width: 100%;font-size: clamp(1rem,2.5vw,1.5rem);
+    display: flex;justify-content: center;align-items: center;
+    border-bottom: 2px solid rgb(0, 60, 128);color: rgb(0, 60, 128);
+}
+.midpage{
+    height: 65%;width: 100%;display: flex;flex-direction: column;border-bottom: 2px solid rgb(0, 60, 128);
+}
+.downpage{
+    height: 20%;width: 100%;display: flex;flex-direction: column;align-items: center;gap: 5px;
+    justify-content: center;
+}
+.top{
+  height: 85%;width: 100%;display: flex;justify-content: center;align-items: center;flex-direction: column;
+}
+
+.one,.two,.three{
+  height: 28%;width: 100%;
+   display: flex;flex-direction: column;gap: 3px;justify-content: center;
+  align-items: center; font-size: clamp(0.3rem,2.5vw,1rem);
+  /* 'Montserrat', sans-serif; */
+ /* }
+ .remem{
+  height: 15%;width: 100%;padding-left: 10px;padding-top: 0%;font-size: clamp(0.3rem,2vw,0.8rem);
+
+ }
+ .matter{
+   height: 50%;width: 80%;
+   display: flex;
+   align-items: center;display: flex;flex-direction: row;border: 2px solid rgb(0, 60, 128);border-radius: 20px; */
+  /* font-size: clamp(0.5rem,2.5vw,1rem);color: rgb(0, 60, 128);gap: 10px; */
+ /* }
+ .field{
+   height: 50%;width: 70%;
+ }
+ .icon{
+   height: 50%;width: 10%;padding-left: 10px;
+ }
+
+ .box{
+   height: 100%;width: 80%;display: flex;border: none;outline: none;font-size: clamp(0.3rem,2vw,0.8rem);
+ }
+
+ .click{
+   height: 30%;width: 30%;border: 2px solid rgb(0, 60, 128);border-radius: 5px;
+  color: rgb(0, 60, 128);
+}
+ .click:hover{
+   background-color: rgb(0, 60, 128);
+   color: white;
+ height: 33%;width: 33%;
+ }
+ .matter:hover{
+   background-color: rgb(0, 60, 128);color: white;
+ }
+ .box:hover{
+   background-color: rgb(0, 60, 128);color: white;
+ }
+ 
+ .doll{
+   height: 98%;width: 20%;border: 2px solid rgb(0, 60, 128);border-radius: 50%;margin-top: 5px;
+   background: url("./userr.jpg");
+   background-size: 100% 100%;
+}
+  */ 
+  /* .box{
+  height: 100px;width: 100px;border: 2px solid black;
+}
+.one{
+  height: 50%;width: 100%;border-bottom: 1px solid black;
+}
+.two{
+  height: 50%;width: 100%;border-bottom: 1px solid black;
+} */
+ .top{
+  height: 200px;width: 100%;background-color: yellow;
+ }
+ /* .footer {
+  background-color: black;
+  color: #e5e7eb;
+  padding: 2.5rem 1.5rem;
+  margin-top: 3rem;
+}
+
+.footerContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .footerContainer {
+    grid-template-columns: repeat(4, 1fr);
+    text-align: left;
+  }
+}
+
+.logoTitle {
+  font-size: 2.25rem;
+  font-weight: bold;
+  color: white;
+  line-height: 1.25;
+}
+
+.logoLine {
+  display: block;
+}
+
+.aboutText {
+  margin-top: 0.75rem;
+  font-size: 1rem;
+  color: #9ca3af;
+}
+
+.sectionTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.linkList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 1rem;
+}
+
+.linkItem {
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.linkItem:hover {
+  color: #F25C05;
+}
+
+.contactText {
+  font-size: 1rem;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.contactText:hover {
+  color: #F25C05;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 2.25rem;
+}
+
+.footerBottom {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #1f2937;
+  font-size: 1rem;
+  text-align: center;
+  color: #6b7280;
+}
+
+.footerBottom a {
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+
+.footerBottom a:hover {
+  color: #F25C05;
+}
+
+.poweredBy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.poweredImage {
+  height: 1.5rem;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .poweredImage {
+    height: 2.5rem;
+  }
+}
+
+   */

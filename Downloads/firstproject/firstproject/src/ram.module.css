@@ -1,0 +1,226 @@
+
+.container {
+  padding: 20px;
+  font-family: 'Barlow Semi Condensed', sans-serif;
+  background: #000;
+  color: #f2f2f2;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* 🎉 Congratulatory Box */
+.congratsBox {
+  background: #111;
+  color: #f2f2f2;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  text-align: center;
+  border-left: 5px solid #ff1744;
+  box-shadow: 0 0 10px rgba(255, 23, 68, 0.2);
+}
+
+.congratsBox h2 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+.congratsBox p {
+  margin-top: 10px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* 🧍 Profile Section */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: nowrap;
+  background: #111;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid #ff1744;
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+}
+
+.header:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 15px rgba(255, 23, 68, 0.3);
+}
+
+.profilePicContainer {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  padding: 5px;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.2);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.profilePicContainer:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 18px rgba(255, 0, 0, 0.4);
+}
+
+.profilePic {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #333;
+}
+
+/* ➕ Profile Info */
+.profileInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+  min-width: 200px;
+}
+
+.profileInfo h1 {
+  font-size: 24px;
+  margin: 0;
+  color: #fff;
+}
+
+.profileInfo p {
+  margin: 5px 0;
+  font-size: 15px;
+  color: #ccc;
+}
+
+/* 🎓 Academic Info */
+.academicBox {
+  min-width: 220px;
+  max-width: 250px;
+  background: #1c1c1c;
+  border-left: 2px solid #444;
+  padding-left: 20px;
+  font-size: 15px;
+  color: #ccc;
+}
+
+.academicBox p {
+  margin: 6px 0;
+}
+
+/* 🏅 Section Title */
+.sectionTitle {
+  font-size: 24px;
+  color: #ff1744;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-align: center;
+
+  /* ✅ Center the block itself */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* ✅ Optional styles for spacing & emphasis */
+  width: fit-content;
+  margin: 30px auto 15px auto; /* centers block horizontally */
+  padding: 5px 15px;
+}
+/* 📦 Card Grid */
+.cardGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* 🧾 Achievement Card */
+.achievementCard {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  background: #121212;
+  border: 1px solid #ff1744;
+  border-radius: 16px;
+  padding: 20px;
+  align-items: center;
+  transition: all 0.4s ease;
+  flex-wrap: wrap;
+}
+
+.achievementCard:hover {
+  transform: translateY(-5px);
+  box-shadow:
+    0 0 12px rgba(255, 23, 68, 0.3),
+    0 6px 20px rgba(255, 0, 0, 0.2);
+}
+
+/* 🔤 Text Content */
+.details {
+  flex: 1;
+  min-width: 280px;
+}
+
+.details h3 {
+  font-size: 26px;
+  color: #ffffff;
+  margin-bottom: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 1px 1px 3px rgba(255, 23, 68, 0.15);
+}
+
+.details p {
+  font-size: 17px;
+  color: #ccc;
+  margin: 6px 0;
+  line-height: 1.6;
+}
+
+/* 📷 Image */
+.imageContainer {
+  width: 320px;
+  max-width: 100%;
+  text-align: center;
+}
+
+.victoryImageLarge {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #444;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.victoryImageLarge:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 23, 68, 0.3);
+}
+
+/* 🔄 Animations */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

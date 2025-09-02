@@ -1,0 +1,43 @@
+.head{
+    height: 50px;width: 100%;background-color: red;
+    display: flex;justify-content: center;align-items: center;font-size: 30px;
+}
+.footer{
+    height: 50px;width: 100%;background-color: rgb(30, 255, 0);
+    display: flex;justify-content: center;align-items: center;font-size: 30px;
+}
+.about{
+    height: 50px;width: 100%;background-color: rgb(255, 238, 0);
+}
+.first{
+    height: 345px;width: 100%;background: radial-gradient(blue,wheat);
+    display: flex;flex-direction: column;
+}
+ .first1{
+    height: 45px;width: 100%;background: radial-gradient(blue,wheat);
+    display: flex;flex-direction: row;
+}
+.mini{
+height: 100%;width: 85%;font-size: 30px;font-weight: bold;
+display:  flex;justify-content: center;align-items: center;
+}
+.large{
+height: 100%;width: 15%;display: flex;justify-content: center;
+align-items: center;
+}
+.marriage{
+height: 70%;width: 75%;border-radius: 10px;font-weight: bold;
+}
+.marriage:hover{
+    background: radial-gradient(rgb(207, 9, 88),white);
+}
+.left{
+  height: 300px;width: 100%;
+    background-color: aquamarine;display: flex;flex-direction: row;
+}
+.pic{
+    height: 70%;width: 25%;border: 2px solid black;
+} 
+ .fix{
+    height: 300px;width: 300px;background-color: blue;
+ }

@@ -1,0 +1,304 @@
+*{
+    margin: 0;padding: 0;
+}
+.top{
+    height: 60px;width: 100%;background-color: rgba(238, 136, 11, 0.966);
+    display: flex;flex-direction: row;word-spacing: 10px;
+
+}
+.bottom{
+    height: 120px;width: 100%;background-color: black;
+    display: flex;flex-direction: column;
+}
+.name{
+height: 25px;width: 100%;display: flex;justify-content: center;align-items: center;
+color: white;word-spacing: 10px;font-size: 18px;font-weight: bold;
+}
+.sur{
+    height: 100%;width: 100%;background-color: black;
+    display: flex;flex-direction: row;
+}
+.o1{
+    height: 100%;width: 25%;background-color: black;
+    display: flex;flex-direction: column;justify-content: center;align-items: center;
+    color: white;
+}
+.he{
+    color: white;
+}
+.o2{
+    height: 100%;width: 50%;color: white;display: flex;
+    justify-content: center;align-items: center;flex-direction: column;gap: 7px;
+    word-spacing: 5px;
+}
+.o3{
+    height: 100%;width: 25%;background-color: white;
+    display: flex;flex-direction: column;
+}
+.o31{
+    height: 80%;width: 100%;
+    display: flex;justify-content: center;align-items: center;flex-direction: column;
+    background-color: black;color: white;
+}
+.o32{
+height: 20%;width: 100%;background-color: black;
+display: flex;justify-content: center;align-items: center;gap: 10px;
+
+}
+p{
+    color: white;
+}
+.icon{
+height: 100%;width: 5%;display: flex;justify-content: center;
+align-items: center; 
+}
+.icon1{
+    height: 90%;width: 90%;border-radius: 50%;border: 1px solid black;
+   background-image: url("./mylogo2.jpg");
+   background-size: 100% 100%;
+}
+.logo{
+    height: 100%;width: 10%;display: flex;
+    justify-content: center;align-items: center;
+}
+.logo1{
+    height: 80%;width: 100%;font-style: oblique;font-size: 18px;
+}
+.header{
+height: 100%;width: 85%;
+color: white;font-size:38px ;font-weight: bold;
+display: flex;justify-content: center;align-items: center;
+}
+.nav{
+    height: 60px;width: 100%;background-color: black;
+    background: radial-gradient(rgba(130, 130, 206, 0.829),wheat); 
+    display: flex;flex-direction: row;
+    justify-content: space-between;align-items: center;
+}
+.sup{
+    height: 100%;width: 50%;
+}
+.sub{
+    height: 100%;width: 50%;display: flex;flex-direction: row;
+    justify-content: space-between;align-items: center;
+}
+.home{
+    height: 50%;width: 15%;border-radius: 10px;border: 2px solid black;
+    display: flex;justify-content: center;align-items: center;
+    font-weight: bold;font-size: 15px;
+}
+.home:hover{
+background: radial-gradient(rgba(212, 17, 49, 0.891),white);
+}
+.about:hover{
+    background: radial-gradient(rgba(212, 17, 49, 0.891),white);
+    }
+    .signin:hover{
+        background: radial-gradient(rgba(212, 17, 49, 0.891),white);
+        }
+        .login:hover{
+            background: radial-gradient(rgba(212, 17, 49, 0.891),white);
+            }
+.about{
+    height: 50%;width: 15%;border-radius: 10px;border: 2px solid black;
+    display: flex;justify-content: center;align-items: center;
+    font-weight: bold;font-size: 15px;
+}
+.get{
+    height: 40px;width: 100px;border-radius: 10px;border: 2px solid black;
+}
+.get:hover{
+    background: radial-gradient(rgba(212, 17, 49, 0.891),white);
+    }
+.login{
+    height: 50%;width: 15%;border-radius: 10px;border: 2px solid black;
+    display: flex;justify-content: center;align-items: center;
+    font-weight: bold;font-size: 15px;
+}
+.signin{
+    height: 50%;width: 15%;border-radius: 10px;border: 2px solid black;
+    display: flex;justify-content: center;align-items: center;
+    font-weight: bold;font-size: 15px;
+}
+.ours{
+    height: 75vh;width: 100%;
+    display: flex;flex-direction: column;
+    background: url("./marriage.jpg");
+    background-size: cover;
+}
+.up{
+    height: 80%;width: 100%;
+    display: flex;flex-direction: column;align-items: center;
+    justify-content: space-around;
+    
+}
+.ourlogo{
+    height: 20%;width: 10%;border: 2px solid black;
+    background: url("./mylogo2.jpg");
+    background-size: cover;
+}
+.hey{
+    font-weight: bold;font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.fortraditional{
+    height: 460px;width: 100%;    background: radial-gradient(blue,wheat);
+    display: flex;flex-direction: column;
+}
+.marghead{
+    height: 60px;width: 100%;border-bottom: 1px solid black;display: flex;
+    font-size: 40px;font-weight: bold;justify-content: center;align-items: center;
+    font-style: italic;
+}
+.slide{
+    height: 400px;width: 100%;
+    display: flex;flex-direction: row;
+}
+ .one{
+height: 400px;width: 70%;
+display: flex;justify-content: center;align-items: center;
+
+}
+.minione{
+    height: 300px;width: 65%;background-color: green;
+}
+  .two{
+    height: 100%;width: 30%;
+    display: flex;flex-direction: column;
+}  
+.two1{
+    height: 90%;width: 100%;display: flex;justify-content: center;
+    align-items: center;
+}
+.forimg{
+    height: 90%;width: 80%;background: url("./m5t.jpg");
+    background-size: 100% 100%;
+    animation-name: zoom;
+    animation-iteration-count: infinite;
+    animation-duration: 3s;
+}
+.forimg1{
+    height: 90%;width: 80%;background: url("./d1.avif");
+    background-size: 100% 100%;
+    animation-name: zoom;
+    animation-iteration-count: infinite;
+    animation-duration: 3s;
+}
+.forimg2{
+    height: 90%;width: 80%;background: url("./b1.jpg");
+    background-size: 100% 100%;
+    animation-name: zoom;
+    animation-iteration-count: infinite;
+    animation-duration: 3s;
+}
+.forimg3{
+    height: 90%;width: 80%;background: url("./v2.jpeg");
+    background-size: 100% 100%;
+    animation-name: zoom;
+    animation-iteration-count: infinite;
+    animation-duration: 3s;
+}
+.forimg4{
+    height: 90%;width: 80%;background: url("./h3.jpg");
+    background-size: 100% 100%;
+    animation-name: zoom;
+    animation-iteration-count: infinite;
+    animation-duration: 3s;
+}
+@keyframes zoom {
+    0%{
+        height: 75%;width: 70%;
+    }
+    50%{
+        height: 90%;width: 90%;
+    }
+    100%{
+        height: 75%;width: 70%; 
+    }
+}
+ .two2{
+    height: 10%;width: 100%;
+} 
+
+ .ms1{
+    height: 300px;width: 100%;
+} 
+p{
+    display: flex;justify-content: center;font-weight: bold;
+}
+.aboutme{
+    height: 600px;width: 100%;background: radial-gradient(rgba(130, 130, 206, 0.829),wheat); 
+}
+.me{
+height: 100px;width: 100%;font-size: 30px;font-weight: bold;
+display: flex;justify-content: center;align-items: center;
+}
+.you{
+height: 420px;width: 100%;display: flex;justify-content: space-around;
+flex-wrap: wrap;
+}
+.us{
+    height: 80px;width: 100%;display: flex;justify-content: center;align-items: center;
+    font-size: 25px;font-weight: bold;
+}
+.container{
+    height: 300px;width: 250px;background-color: black;
+    animation-name: con;
+    animation-iteration-count: infinite;
+    animation-duration: 2s;
+    display: flex;flex-direction: column;
+}
+@keyframes shape {
+    0%{
+        height: 150px;width: 150px;
+    }
+    50%{
+height:130px ;width: 130px;
+    }
+    100%{
+        height: 150px;width: 150px;
+    }
+}
+.round{
+height: 50%;width: 100%;
+display: flex;justify-content: center;align-items: center;
+}
+.under{
+    height: 50%;width: 100%;display: flex;flex-direction: column;
+    justify-content: center;align-items: center;gap: 10px;
+
+}
+.shape{
+    height: 150px;width: 150px;border-radius: 50%;
+    animation-name: shape;
+    animation-iteration-count: infinite;
+    animation-duration: 2s;
+}
+.style{
+    font-weight: bold;font-size: 20px;color: white;
+}
+.style1{
+    font-weight: bold;font-size: 15px;color: white;
+}
+.next{
+    height: 250px;width: 100%;display: flex;flex-direction: row;
+    background: radial-gradient(rgba(130, 130, 206, 0.829),wheat); 
+}
+.left{
+height: 100%;width: 50%;display: flex;justify-content: center;align-items: center;
+}
+.right{
+    height: 100%;width: 50%;display: flex;flex-direction: column;
+    gap: 5PX;
+
+}
+.girl{
+    height: 80%;width: 60%;background: url("./eve.jpg");
+    background-size: 100% 100%;
+}
+.phone1{
+    height: 30px;width: 100px;border-radius: 10px;border: 2px solid black;
+    background-color: black;color: white;font-weight: bold;
+}
+
+ 

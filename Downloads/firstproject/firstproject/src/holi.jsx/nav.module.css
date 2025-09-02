@@ -1,0 +1,88 @@
+*{
+    /* background-image: url(./holibackground1.avif); */
+    background-size: cover;
+    
+}
+.navs{
+    height: 50px;width: 100%;
+    /* font-style: italic;font-size: 30px;display: flex;
+    align-items: center;justify-content: center;font-weight: bolder; */
+    display: flex;justify-content: space-evenly;
+    flex-direction: row;
+    background-image: url(./holibackground1.avif); 
+     background-size:  100% 100%; 
+
+
+}
+.icon{
+    height: 100%;width: 7%;border: 1px;border-radius: 50%;
+    background-image: url(./holiwish.jpg);
+}
+.main{
+    height: 100%;width: 80%;font-style: italic;font-size: 40px;display: flex;font-weight: bolder;
+    justify-content: center;align-items: center;  
+}
+.queote{
+    height: 100%;width: 13%;font-style: oblique;
+    display: flex;align-items: end;font-weight: bold;
+}
+.content{
+    height: 500px;width: 100%;
+    display: flex;flex-direction: row;justify-content: center;align-items: center;
+    gap: 30px;
+    background-image: url(./backtop.jpg);
+    background-size: 100% 100%;
+}
+.video{
+    height: 70%;width: 40%;
+    display: flex;justify-content: center;align-items: center;
+    object-fit: cover;
+    object-fit: fill;
+     /* background-image: url(./rangde.mp4);
+     background-repeat: no-repeat;
+     background-size: 100% 100%;
+     cursor: pointer; */
+     
+}
+
+.wish{
+    height: 70%;width: 40%;
+     background-image: url(./holiwish.jpg);  
+     background-size: 100% 100%;
+}
+.pics{
+    height: 700px;width: 100%;background-color: aqua;
+    display: flex;flex-direction: column;
+  
+}
+.baloon{
+    height: 350px;width: 100%;
+    display: flex;flex-direction: row;justify-content: center;
+    align-items: center;gap: 25px;
+    background-image: url(./color.jpg);
+}
+.water{
+    height: 350px;width: 100%;
+     background-image: url(./hand.jpg); 
+    background-size: 100% 100%;
+    display: flex;justify-content: space-between;align-items: center;
+  
+}
+.none{
+    height: 70%;width: 30%;background-color: palevioletred;
+    background-image: url(./gun.avif);
+}
+.one{
+    height: 70%;width: 25%;background-color: blue;
+    background-image: url(./botpic.jpg);
+    background-size: 100% 100%;
+}
+.two{
+    height: 70%;width: 25%;background-color: blue;
+    background-image: url(./endpic.jpg);
+    background-size: 100% 100%;
+}
+.three{
+    height: 70%;width: 25%;background-color: blue;
+    background-image: url(./baloon.jpg);
+ }

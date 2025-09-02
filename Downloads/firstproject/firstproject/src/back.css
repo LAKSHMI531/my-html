@@ -1,0 +1,11 @@
+.me{
+  height: 600px;width: 600px;border: 10px dotted black;
+  background-color: green;
+  padding: 20px;
+  background-image: url("./backtop.jpg");
+  background-repeat: no-repeat;
+/* background-size: contain; */
+/* background-position: center; */
+/* background-attachment: scroll; */
+background-clip: content-box;
+ }

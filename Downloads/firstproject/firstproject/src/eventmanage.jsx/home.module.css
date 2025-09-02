@@ -1,0 +1,120 @@
+.head{
+    height: 50px;width: 100%;background-color: red;
+    display: flex;justify-content: center;align-items: center;font-size: 30px;
+}
+.footer{
+    height: 50px;width: 100%;background-color: rgb(30, 255, 0);
+    display: flex;justify-content: center;align-items: center;font-size: 30px;
+}
+.about{
+    height: 50px;width: 100%;background-color: rgb(255, 238, 0);
+}
+.first{
+    height: 345px;width: 100%;background: radial-gradient(blue,wheat);
+    display: flex;flex-direction: column;
+}
+ .first1{
+    height: 45px;width: 100%;background: radial-gradient(blue,wheat);
+    display: flex;flex-direction: row;
+}
+.mini{
+height: 100%;width: 85%;font-size: 30px;font-weight: bold;
+display:  flex;justify-content: center;align-items: center;color: cornsilk;font-weight: bold;
+font-style: italic;
+}
+.large{
+height: 100%;width: 15%;display: flex;justify-content: center;
+align-items: center;
+}
+.marriage{
+height: 70%;width: 70%;border-radius: 10px;font-weight: bold;
+animation-name: marriage;
+animation-iteration-count: infinite;
+animation-duration: 1s;
+}
+
+@keyframes marriage {
+    0%{
+        background-color: white;
+        height: 95%;width: 65%;
+    }
+    100%{
+        background: radial-gradient(rgb(207, 9, 88),white);
+
+    }
+}
+.left{
+  height: 300px;width: 100%;
+  display: flex;flex-direction: row;
+  justify-content: center;align-items: center;gap: 50px;
+  animation-name: my;
+  animation-iteration-count: infinite;
+  animation-duration: 3s;
+}
+@keyframes my{
+    0%{
+        background: radial-gradient(blue,rgb(245, 179, 236));
+    }
+    100%{
+        background-color: lemonchiffon;
+    }
+}
+
+.pic{
+    height: 70%;width: 25%;
+    background: url("./pic1.jpg");background-size: cover;
+} 
+.pic1{
+    height: 70%;width: 25%;
+    background: url("./pic2.jpg");background-size: cover;
+} 
+.pic2{
+    height: 70%;width: 25%;
+    background: url("./pic3.jpg");background-size: cover;
+} 
+.picb1{
+    height: 70%;width: 25%;
+    background: url("b1.jpg");background-size: cover;
+} 
+.picb2{
+    height: 70%;width: 25%;
+    background: url("b2.jpg");background-size: cover;
+} 
+.picb3{
+    height: 70%;width: 25%;
+    background: url("b3.jpg");background-size: 100% 100% ;
+
+} 
+.picv1{
+    height: 70%;width: 25%;
+    background: url("v1.jpg");background-size: cover;
+    background-size: 100% 100% ;
+} 
+.picv2{
+    height: 70%;width: 25%;
+    background: url("v4.jpg");background-size: cover;
+    background-size: 100% 100% ;
+} 
+.picv3{
+    height: 70%;width: 25%;
+    background: url("v3.jpg");background-size: 100% 100% ;
+
+} 
+.pich1{
+    height: 70%;width: 25%;
+    background: url("h1.jpg");background-size: cover;
+    background-size: 100% 100% ;
+} 
+.pich2{
+    height: 70%;width: 25%;
+    background: url("h2.jpg");background-size: cover;
+    background-size: 100% 100% ;
+} 
+.pich3{
+    height: 70%;width: 25%;
+    background: url("h3.jpg");background-size: 100% 100% ;
+
+} 
+ .fix{
+    height: 300px;width: 300px;background-color: blue;
+ }
